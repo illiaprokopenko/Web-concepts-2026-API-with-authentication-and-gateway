@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+
+# Test coverage
+coverage/
+
+# Editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
